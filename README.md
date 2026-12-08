@@ -1,0 +1,64 @@
+# Kuiper-Darkstar Racing — website
+
+The website files for Kuiper-Darkstar Racing. The site is one large HTML page.
+
+Live copy on GitHub Pages: <https://darkstarspace.github.io/kdr-site/>
+
+## How it works
+
+The page does not run on any laptop. GitHub stores the files and GitHub Pages
+serves them. Push a change and the site rebuilds by itself in about one minute.
+
+The build is the workflow in `.github/workflows/pages.yml`. It publishes the
+folder `public/` on every push to `main`.
+
+## Files
+
+| Path | What it is |
+| --- | --- |
+| `public/index.html` | The homepage. Most text, styles and scripts are inside it. |
+| `public/maintenance.html` | A copy of the homepage. Kept as a spare. |
+| `public/images/` | Logos and photos. `index.html` uses `afro-banner.webp`, `ptcc-banner.webp` and an inline logo. |
+| `_archive/index.html` | An older copy of the homepage. Not published. |
+| `deploy.json`, `worker.js` | Settings for hosting on Freebuff sites. Not used by GitHub Pages. |
+
+## Edit from another computer with Freebuff
+
+1. Install Freebuff and Git on that computer.
+2. Get the files:
+   ```
+   git clone https://github.com/DarkstarSpace/kdr-site.git
+   ```
+3. Open the `kdr-site` folder in Freebuff and make your changes.
+4. Commit and push:
+   ```
+   git add -A
+   git commit -m "Short note about the change"
+   git push
+   ```
+   The first push on a new computer asks you to sign in to GitHub.
+
+## Edit in the browser, without any computer
+
+1. Open <https://github.com/DarkstarSpace/kdr-site>.
+2. Open `public/index.html` and click the pencil icon.
+3. Change the text and click **Commit changes**.
+
+The same workflow publishes it.
+
+## Rules of thumb
+
+- The repo is the one source of the site. A change that is not pushed does not
+  show on the live site.
+- To find text in `public/index.html`, search for the words you see on the page.
+- To change a photo, put the new file in `public/images/` and keep the same file
+  name. Then the page finds it without other edits.
+- A Freebuff project folder on a laptop is not stored in your Freebuff account.
+  Another computer sees the site only after you clone the repo.
+
+## Troubleshooting
+
+- The workflow shows red at **Actions** → **Configure Pages**: Pages is off.
+  Turn it on at **Settings** → **Pages** → **Source** → **GitHub Actions**.
+- The site still shows old text after a successful deploy: wait a minute, then
+  reload with `Ctrl+F5`. GitHub keeps a cached copy for a short time.
