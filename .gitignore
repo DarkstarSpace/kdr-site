@@ -1,0 +1,10 @@
+# Freebuff desktop app metadata (machine-local, not part of the site)
+.freebuff/
+
+# Chat attachments and local scratch files
+.cloud-attachments/
+diag/
+
+# OS junk
+.DS_Store
+Thumbs.db
