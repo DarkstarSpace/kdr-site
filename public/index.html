@@ -78,16 +78,7 @@ a { color: inherit; }
 .nav-menu a[aria-current="page"] { box-shadow: none; color: var(--fg); background: var(--bg); }
 .nav-group:hover .nav-menu, .nav-group:focus-within .nav-menu, .nav-group[data-open="true"] .nav-menu { display: flex; }
 section[data-view] { padding-bottom: 80px; }
-#next-race { padding-bottom: 0; }
-.next { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 20px 40px; background: var(--surface); border: 1px solid var(--line); padding: 24px; margin-top: 16px; }
-.next .when { font-family: var(--font-head); font-weight: 600; font-size: 1.6rem; line-height: 1.2; text-transform: uppercase; margin: 0 0 4px; }
-.next .when-sub { color: var(--muted); margin: 0; font-size: 0.92rem; }
-.next h3 { margin: 0 0 8px; font-size: 1.6rem; }
-.next dl { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 8px 20px; font-size: 0.95rem; }
-.next dt { color: var(--muted); }
-.next dd { margin: 0; min-width: 0; overflow-wrap: anywhere; }
-.next .desc { margin: 14px 0 0; color: var(--muted); font-size: 0.95rem; }
-@media (max-width: 720px) { .next { grid-template-columns: minmax(0, 1fr); padding: 18px; } }
+#latest-news { padding-bottom: 0; }
 .hof-title { border-top: 0; padding-top: 0; }
 
 /* Intro */
@@ -180,7 +171,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
 .team { background: var(--surface); border: 1px solid var(--line); padding: 20px; display: flex; flex-direction: column; gap: 8px; min-width: 0; }
 .team .code { align-self: flex-start; padding: 1px 8px; border: 1px solid var(--accent); border-radius: 3px; font-size: 0.78rem; font-weight: 600; letter-spacing: 0.06em; color: var(--accent); }
 .team h3 { margin: 0; font-size: 1.5rem; }
-#next-race { padding-top: 40px; }
+#latest-news { padding-top: 40px; }
 .hero-afo { min-height: 470px; background: #0c0e12; }
 .hero-afo img { object-position: 50% 68%; }
 .hero-afo .hero-shade { background: linear-gradient(to top, rgba(8,10,14,0.85) 0%, rgba(8,10,14,0.25) 55%, rgba(8,10,14,0) 100%); }
@@ -372,7 +363,7 @@ td, th, .list .nm, .post h3, .team h3, .round-head h3 { overflow-wrap: anywhere;
         <h1>Kuiper-Darkstar Racing</h1>
         <p class="hero-lede">A simracing team with passion for racing</p>
         <div class="hero-cta">
-          <a class="cta primary" href="#next-race">Next race</a>
+          <a class="cta primary" href="#latest-news">Latest news</a>
           <a class="cta" href="#hall-of-fame">Hall of Fame</a>
         </div>
       </div>
@@ -738,10 +729,17 @@ td, th, .list .nm, .post h3, .team h3, .round-head h3 { overflow-wrap: anywhere;
         <p class="sec-note">Pick a season, then a round, to see the results.</p>
         <div data-seasons></div>
       </section>
-      <section class="panel" data-sub-panel="blog" hidden>
+      <section class="panel" data-sub-panel="blog" hidden id="rra-blog">
         <h2>Blog</h2>
         <p class="sec-note">News and race reports for this series.</p>
-        <div class="empty">No posts yet. Race reports and team news will appear here.</div>
+        <ol class="posts">
+          <li class="post">
+            <h3>Debut at Regional Rally Association</h3>
+            <p class="post-date">7 December 2026</p>
+            <p>Kuiper-Darkstar Racing made its rally debut at RRA's Beyond the Curtain Rally Series' (BCRS) 4th round of the championship, at Alūksne in Latvia. The team's rally endeavour ended abruptly. A driver error causing our crew to accidentally hit a tyre barrier on the inside of one of the turns causing a major damage to our drivetrain, costing us the whole first leg. Second leg didn't last long as we had similar issues, this time with steering in the rain. However, our team is already preparing for the next rally, which will be the closest we get to our base of operations.</p>
+            <p>See you at Rajd Polski in Wrocław!</p>
+          </li>
+        </ol>
       </section>
     </div>
   </div>
@@ -839,24 +837,15 @@ td, th, .list .nm, .post h3, .team h3, .round-head h3 { overflow-wrap: anywhere;
     </div>
   </section>
 
-  <section id="next-race" data-view="home">
+  <section id="latest-news" data-view="home">
     <div class="wrap">
-      <h2>Next race</h2>
-      <div class="next">
-        <div>
-          <p class="when">Sun 29 Nov 2026</p>
-          <p class="when-sub">20:00 CET</p>
-        </div>
-        <div>
-          <h3>PTCC Sepang PST</h3>
-          <dl>
-            <dt>Event</dt><dd>Pre-season testing</dd>
-            <dt>Organiser</dt><dd>PTCC</dd>
-            <dt>Briefing</dt><dd>Drivers briefing before the session</dd>
-          </dl>
-          <p class="desc">A testing race to see if everything works.</p>
-        </div>
-      </div>
+      <h2>Latest news</h2>
+      <article class="post">
+        <h3>Debut at Regional Rally Association</h3>
+        <p class="post-date">7 December 2026</p>
+        <p>Kuiper-Darkstar Racing made its rally debut at RRA's Beyond the Curtain Rally Series' (BCRS) 4th round of the championship, at Alūksne in Latvia. The team's rally endeavour ended abruptly. A driver error causing our crew to accidentally hit a tyre barrier on the inside of one of the turns causing a major damage to our drivetrain, costing us the whole first leg. Second leg didn't last long as we had similar issues, this time with steering in the rain. However, our team is already preparing for the next rally, which will be the closest we get to our base of operations.</p>
+        <p>See you at Rajd Polski in Wrocław!</p>
+      </article>
     </div>
   </section>
 
