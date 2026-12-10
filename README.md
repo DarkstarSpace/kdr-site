@@ -18,6 +18,8 @@ There are two copies of the site:
 | --- | --- |
 | <https://darkstarspace.github.io/kdr-site/> | By itself, on a push to `main`. |
 | <https://kdr.freebuff.site> | Only when the folder is deployed to the Freebuff site `kdr`. A push does not change it. |
+| <https://www.kdr.dvidpi.net> | Custom domain of the second Freebuff site. Updates on a deploy to that site. |
+| <https://kdrteam.freebuff.site> | Same second site. It sends you to `www.kdr.dvidpi.net`. |
 
 A change to `public/` needs a push and a deploy to show on both.
 

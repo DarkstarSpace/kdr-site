@@ -10,12 +10,13 @@ This repo is the Kuiper-Darkstar Racing website. It is static HTML, no build ste
 - `_archive/index.html` — an old copy. Do not edit it.
 - `.github/workflows/pages.yml` — publishes `public/` to GitHub Pages on a push to `main`.
 
-There are two copies of the site:
+There are three live addresses, from two Freebuff sites and GitHub Pages:
 
 - https://darkstarspace.github.io/kdr-site/ — updates by itself on a push to `main`.
 - https://kdr.freebuff.site — the test site. It updates only when you deploy this folder to the Freebuff site `kdr`. A push does not change it.
+- https://www.kdr.dvidpi.net — the custom domain of the second Freebuff site, `Kuiper-Darkstar Racing`. It updates on a deploy to that site.
 
-After a change to `public/`, do both: push, and deploy the folder to the site.
+After a change to `public/`, do all three: push, and deploy the folder to both Freebuff sites.
 
 ## The main rule: result data goes in two places
 
