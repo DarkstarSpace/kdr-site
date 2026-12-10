@@ -20,6 +20,8 @@ folder `public/` on every push to `main`.
 | `public/maintenance.html` | A copy of the homepage. Kept as a spare. |
 | `public/images/` | Logos and photos. `index.html` uses `afro-banner.webp`, `ptcc-banner.webp` and an inline logo. |
 | `_archive/index.html` | An older copy of the homepage. Not published. |
+| `AGENTS.md` | Rules for AI sessions. It tells them to fill Latest Result and Overall Results together. |
+| `.github/copilot-instructions.md` | The same rules, in the short form that GitHub Copilot reads. |
 | `deploy.json`, `worker.js` | Settings for hosting on Freebuff sites. Not used by GitHub Pages. |
 
 ## Edit from another computer with Freebuff
