@@ -194,6 +194,10 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
 .hero-archive img { object-position: 50% 45%; }
 .hero-archive .hero-shade { background: linear-gradient(to top, rgba(8,10,14,0.88) 0%, rgba(8,10,14,0.3) 55%, rgba(8,10,14,0.05) 100%); }
 .archive-body { padding-block: 32px 80px; }
+.hero-hof { min-height: 420px; background: #0c0e12; }
+.hero-hof img { object-position: 50% 55%; }
+.hero-hof .hero-shade { background: linear-gradient(to top, rgba(8,10,14,0.88) 0%, rgba(8,10,14,0.3) 55%, rgba(8,10,14,0.05) 100%); }
+.hof-body { padding-block: 32px 80px; }
 .afo-about { padding-block: 48px 80px; }
 .subtabs { display: flex; gap: 4px 28px; border-bottom: 1px solid var(--line); margin-top: 8px; }
 .subtabs a { padding: 14px 0; font-size: 0.95rem; font-weight: 600; color: var(--muted); text-decoration: none; border-bottom: 2px solid transparent; margin-bottom: -1px; }
@@ -797,12 +801,15 @@ td, th, .list .nm, .post h3, .team h3, .round-head h3 { overflow-wrap: anywhere;
   </div>
 
   <section id="hall-of-fame" data-view="hall-of-fame">
-    <div class="wrap">
-      <div class="hof-title">
-        <h2>Hall of Fame</h2>
-        <p class="sec-note">Wins, podiums and titles scored by our drivers.</p>
+    <div class="hero hero-hof">
+      <img src="images/hof-banner.webp" alt="Dark blue number 20 Renault Megane TCR with a Fender and minibricks livery, blurring past the trees at speed">
+      <div class="hero-shade"></div>
+      <div class="wrap hero-copy">
+        <h1>Hall of Fame</h1>
+        <p class="hero-lede">Wins, podiums and titles scored by our drivers.</p>
       </div>
-
+    </div>
+    <div class="wrap hof-body">
       <h3>Race wins</h3>
       <div class="table-scroll">
         <table>
