@@ -27,6 +27,7 @@ A change to `public/` needs a push and a deploy to show on both.
 | --- | --- |
 | `public/index.html` | The homepage. Most text, styles and scripts are inside it. |
 | `public/maintenance.html` | A copy of the homepage. Kept as a spare. |
+| `public/wip.html` | The "updates in the wind tunnel" screen. Always online at `https://kdr.freebuff.site/wip.html`. |
 | `public/images/` | Logos and photos. `index.html` uses `afro-banner.webp`, `ptcc-banner.webp` and an inline logo. |
 | `_archive/index.html` | An older copy of the homepage. Not published. |
 | `AGENTS.md` | Rules for AI sessions. It tells them to fill Latest Result and Overall Results together. |
@@ -56,6 +57,19 @@ A change to `public/` needs a push and a deploy to show on both.
 3. Change the text and click **Commit changes**.
 
 The same workflow publishes it.
+
+## Show the "updates in the wind tunnel" screen
+
+The screen is saved in `public/wip.html`. It stays online at
+<https://kdr.freebuff.site/wip.html>, so you can always open it.
+
+To show it as the main page, change one word in `public/index.html`:
+
+```html
+<meta name="kdr-wip" content="on">
+```
+
+Then push and deploy. To show the full site again, set the word back to `off`.
 
 ## Rules of thumb
 

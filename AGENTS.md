@@ -6,6 +6,7 @@ This repo is the Kuiper-Darkstar Racing website. It is static HTML, no build ste
 
 - `public/index.html` — the live page. Make every edit here.
 - `public/maintenance.html` — a spare copy of the page. After every edit, copy the page over it: `cp public/index.html public/maintenance.html`.
+- `public/wip.html` — the "updates in the wind tunnel" screen. Do not delete it. It is always online at `/wip.html`.
 - `_archive/index.html` — an old copy. Do not edit it.
 - `.github/workflows/pages.yml` — publishes `public/` to GitHub Pages on a push to `main`.
 
