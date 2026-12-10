@@ -64,3 +64,6 @@ The same workflow publishes it.
   Turn it on at **Settings** → **Pages** → **Source** → **GitHub Actions**.
 - The site still shows old text after a successful deploy: wait a minute, then
   reload with `Ctrl+F5`. GitHub keeps a cached copy for a short time.
+- The workflow shows red at **Actions** → **Deploy**: GitHub had a short hiccup.
+  Open **Actions**, pick the run and click **Re-run jobs**. If you cannot, push
+  any small change again.
