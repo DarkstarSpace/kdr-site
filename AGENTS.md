@@ -71,6 +71,7 @@ The seed is a JSON block near the end of the page, after `</footer>`, before the
 | `status` | string | Text next to the position, e.g. `"Final position"` or `"Current position · 22 pts"`. |
 | `rounds` | array | Every round of the season, in order. |
 | `rounds[].name` | string | Round name, e.g. `"Jeddah"`, `"Spa"`. |
+| `rounds[].round` | number, optional | Real round number, e.g. `4`. The page uses the place in the list when this is missing. |
 | `rounds[].points` | string, optional | Points scored at that round, e.g. `"6.5"`. Omit it when not known. |
 | `rounds[].results` | array | Result rows. Use `[]` when the round has no results yet. |
 | `results[].driver` | string | Driver name. |
@@ -82,6 +83,7 @@ Rules for the seed:
 
 - Keep all rounds of the season in the list, even the ones that have not run. A future round keeps `"results": []`, the same way AFO Season 5 keeps Sepang to Spa empty.
 - Use the same numbers as the Latest Result panel. Never add a position, a driver, a point score or a DNF that the user did not give.
+- Use `round` when the event is not the first round of the season. RRA's Rally Aluksne is `"round": 4`.
 - Put the rows of one sprint group together. The page prints a group header row when the group name changes.
 - Round tabs render as `R4 Jeddah`, and the round heading as `Round 4 · Jeddah`. The page opens the last round that has results.
 - The seed must be valid JSON on one line inside the script tag. No comments, no trailing commas.

@@ -877,7 +877,7 @@ td, th, .list .nm, .post h3, .team h3, .round-head h3 { overflow-wrap: anywhere;
   </div>
 </footer>
 
-<script type="application/json" id="rra-seasons">{"1": {"rounds": [{"name": "Rally Aluksne", "results": [{"driver": "\u0160imon Pavl\u00edk", "result": "P10", "points": null}]}]}}</script>
+<script type="application/json" id="rra-seasons">{"1": {"rounds": [{"round": 4, "name": "Rally Aluksne", "results": [{"driver": "\u0160imon Pavl\u00edk", "result": "P10", "points": null}]}]}}</script>
 <script type="application/json" id="seasons-seed">{"2": {"position": "9th", "status": "Final position", "rounds": []}, "3": {"position": "7th", "status": "Final position", "rounds": []}, "4": {"position": "9th", "status": "Final position", "rounds": []}, "5": {"position": "7th", "status": "Current position · 22 pts", "rounds": [{"name": "Bahrain", "points": "6", "results": [{"driver": "Jacob Ordonez", "result": "P7", "points": "6"}, {"driver": "Jacob Formy", "result": "DNF", "points": null}]}, {"name": "Miami", "points": "6.5", "results": [{"group": "Sprint 1", "driver": "Jacob Formy", "result": "P10", "points": "0.5"}, {"group": "Sprint 1", "driver": "Jacob Ordonez", "result": "P17", "points": null}, {"group": "Sprint 2", "driver": "Jacob Formy", "result": "P4", "points": "6"}, {"group": "Sprint 2", "driver": "Jacob Ordonez", "result": "DNF", "points": null}]}, {"name": "Istanbul", "points": "6", "results": [{"driver": "Jacob Ordonez", "result": "P7", "points": "6"}, {"driver": "Jacob Formy", "result": "DNF", "points": null}]}, {"name": "Jeddah", "results": [{"group": "Sprint 1", "driver": "Jacob Formy", "result": "P16", "points": null}, {"group": "Sprint 1", "driver": "Jacob Ordonez", "result": "P17", "points": null}, {"group": "Sprint 2", "driver": "Jacob Ordonez", "result": "P7", "points": "3"}, {"group": "Sprint 2", "driver": "Jacob Formy", "result": "P10", "points": "0.5"}]}, {"name": "Sepang", "results": []}, {"name": "Silverstone", "results": []}, {"name": "Indianapolis", "results": []}, {"name": "Abu Dhabi", "results": []}, {"name": "Interlagos", "results": []}, {"name": "Spa", "results": []}]}}</script>
 <script type="application/json" id="posts-seed">{"posts":[{"title":"KDR unveils their new Miami special livery","date":"26 November 2026","body":"Kuiper-Darkstar Racing has revealed a one-off livery for the Miami round. The cars keep their black base, with the nose fading from teal into magenta, palm silhouettes across the sidepods and the sunset panels carried onto the engine cover. Cars 59 and 20 will both run it for the weekend.","images":[{"src":"images/miami-livery-1.jpg","alt":"Both KDR cars in the Miami livery, front three-quarter view"},{"src":"images/miami-livery-2.jpg","alt": "Car 20 in the Miami livery, side view with palm silhouettes and sunset fade"},{"src":"images/miami-livery-3.jpg","alt": "Side profile of the Miami livery against a light background"},{"src":"images/miami-livery-4.jpg","alt": "Front view of car 20 showing the teal-to-magenta nose"}]}]}</script>
 <script type="application/json" id="roster-seed">{"drivers":[{"name":"Jacob Ordonez","series":"AFO","number":"20"},{"name":"Jacob Formy","series":"AFO","number":"69"},{"name":"TBD","series":"ARROW (KDA)"},{"name":"TBD","series":"ARROW (KDA)"},{"name":"\u0160imon Pavl\u00edk","series":"RRA","number":"93"},{"name":"\u0160imon Pavl\u00edk","series":"WTCS","number":"93"},{"name":"TBD","series":"WTCS"},{"name":"TBA","series":"IRO"},{"name":"TBA","series":"IRO"},{"name":"Murat Sesli","series":"PTCC","number":"95"},{"name":"TBA","series":"PTCC"}]}</script>
@@ -992,7 +992,7 @@ td, th, .list .nm, .post h3, .team h3, .round-head h3 { overflow-wrap: anywhere;
     function roundPanel(season, r, idx) {
       var box = el('div', 'round-panel');
       var head = el('div', 'round-head');
-      head.appendChild(el('h3', null, 'Round ' + (idx + 1) + ' \u00b7 ' + r.name));
+      head.appendChild(el('h3', null, 'Round ' + (r.round || (idx + 1)) + ' \u00b7 ' + r.name));
       if (r.points) head.appendChild(el('span', 'round-pts', r.points + ' pts'));
       box.appendChild(head);
       if (!r.results || !r.results.length) {
@@ -1059,7 +1059,7 @@ td, th, .list .nm, .post h3, .team h3, .round-head h3 { overflow-wrap: anywhere;
         panel.appendChild(roundPanel(n, rounds[i], i));
       }
       rounds.forEach(function (r, i) {
-        var b = el('button', 'round-tab', 'R' + (i + 1) + ' ' + r.name);
+        var b = el('button', 'round-tab', 'R' + (r.round || (i + 1)) + ' ' + r.name);
         b.type = 'button';
         b.setAttribute('role', 'tab');
         b.addEventListener('click', function () { pick(i); });
