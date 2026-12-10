@@ -12,6 +12,15 @@ serves them. Push a change and the site rebuilds by itself in about one minute.
 The build is the workflow in `.github/workflows/pages.yml`. It publishes the
 folder `public/` on every push to `main`.
 
+There are two copies of the site:
+
+| Address | How it updates |
+| --- | --- |
+| <https://darkstarspace.github.io/kdr-site/> | By itself, on a push to `main`. |
+| <https://kdr.freebuff.site> | Only when the folder is deployed to the Freebuff site `kdr`. A push does not change it. |
+
+A change to `public/` needs a push and a deploy to show on both.
+
 ## Files
 
 | Path | What it is |

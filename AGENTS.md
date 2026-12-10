@@ -9,6 +9,13 @@ This repo is the Kuiper-Darkstar Racing website. It is static HTML, no build ste
 - `_archive/index.html` — an old copy. Do not edit it.
 - `.github/workflows/pages.yml` — publishes `public/` to GitHub Pages on a push to `main`.
 
+There are two copies of the site:
+
+- https://darkstarspace.github.io/kdr-site/ — updates by itself on a push to `main`.
+- https://kdr.freebuff.site — the test site. It updates only when you deploy this folder to the Freebuff site `kdr`. A push does not change it.
+
+After a change to `public/`, do both: push, and deploy the folder to the site.
+
 ## The main rule: result data goes in two places
 
 Each series view (AFO, ARROW, AFRO, PTCC, WTCS, GTAC, IRO, RRA, Special Events) has three sub-panels: **Latest Result**, **Overall Results** and **Blog**.
