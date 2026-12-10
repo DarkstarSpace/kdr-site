@@ -523,7 +523,7 @@ td, th, .list .nm, .post h3, .team h3, .round-head h3 { overflow-wrap: anywhere;
       <section class="panel" data-sub-panel="result">
         <h2>Latest Result</h2>
         <p class="sec-note">The most recent round for this series.</p>
-        <div class="empty">No results recorded yet.</div>
+        <p class="foot-note">LEAGUE IS OVER</p>
       </section>
       <section class="panel" data-sub-panel="results" hidden>
         <h2>Overall Results</h2>
@@ -877,7 +877,7 @@ td, th, .list .nm, .post h3, .team h3, .round-head h3 { overflow-wrap: anywhere;
   </div>
 </footer>
 
-<script type="application/json" id="afro-seasons">{"1": {"label": "Season 1", "position": "P2", "status": "Constructors", "rounds": []}, "2": {"label": "Season 2", "position": "P3", "rounds": []}, "AFRONXT": {"label": "AFRONXT", "position": "P2", "status": "KDA", "rounds": []}}</script>
+<script type="application/json" id="afro-seasons">{"1": {"label": "Season 1", "position": "P2", "status": "Constructors", "note": "Results will be updated when provided by league management", "rounds": []}, "2": {"label": "Season 2", "position": "P3", "note": "Results will be updated when provided by league management", "rounds": []}, "AFRONXT": {"label": "AFRONXT", "position": "P2", "status": "KDA", "note": "Results will be updated when provided by league management", "rounds": []}}</script>
 <script type="application/json" id="rra-seasons">{"1": {"rounds": [{"round": 4, "name": "Rally Aluksne", "results": [{"driver": "\u0160imon Pavl\u00edk", "result": "P10", "points": null}]}]}}</script>
 <script type="application/json" id="seasons-seed">{"2": {"position": "9th", "status": "Final position", "rounds": []}, "3": {"position": "7th", "status": "Final position", "rounds": []}, "4": {"position": "9th", "status": "Final position", "rounds": []}, "5": {"position": "7th", "status": "Current position · 22 pts", "rounds": [{"name": "Bahrain", "points": "6", "results": [{"driver": "Jacob Ordonez", "result": "P7", "points": "6"}, {"driver": "Jacob Formy", "result": "DNF", "points": null}]}, {"name": "Miami", "points": "6.5", "results": [{"group": "Sprint 1", "driver": "Jacob Formy", "result": "P10", "points": "0.5"}, {"group": "Sprint 1", "driver": "Jacob Ordonez", "result": "P17", "points": null}, {"group": "Sprint 2", "driver": "Jacob Formy", "result": "P4", "points": "6"}, {"group": "Sprint 2", "driver": "Jacob Ordonez", "result": "DNF", "points": null}]}, {"name": "Istanbul", "points": "6", "results": [{"driver": "Jacob Ordonez", "result": "P7", "points": "6"}, {"driver": "Jacob Formy", "result": "DNF", "points": null}]}, {"name": "Jeddah", "results": [{"group": "Sprint 1", "driver": "Jacob Formy", "result": "P16", "points": null}, {"group": "Sprint 1", "driver": "Jacob Ordonez", "result": "P17", "points": null}, {"group": "Sprint 2", "driver": "Jacob Ordonez", "result": "P7", "points": "3"}, {"group": "Sprint 2", "driver": "Jacob Formy", "result": "P10", "points": "0.5"}]}, {"name": "Sepang", "results": []}, {"name": "Silverstone", "results": []}, {"name": "Indianapolis", "results": []}, {"name": "Abu Dhabi", "results": []}, {"name": "Interlagos", "results": []}, {"name": "Spa", "results": []}]}}</script>
 <script type="application/json" id="posts-seed">{"posts":[{"title":"KDR unveils their new Miami special livery","date":"26 November 2026","body":"Kuiper-Darkstar Racing has revealed a one-off livery for the Miami round. The cars keep their black base, with the nose fading from teal into magenta, palm silhouettes across the sidepods and the sunset panels carried onto the engine cover. Cars 59 and 20 will both run it for the weekend.","images":[{"src":"images/miami-livery-1.jpg","alt":"Both KDR cars in the Miami livery, front three-quarter view"},{"src":"images/miami-livery-2.jpg","alt": "Car 20 in the Miami livery, side view with palm silhouettes and sunset fade"},{"src":"images/miami-livery-3.jpg","alt": "Side profile of the Miami livery against a light background"},{"src":"images/miami-livery-4.jpg","alt": "Front view of car 20 showing the teal-to-magenta nose"}]}]}</script>
@@ -1041,7 +1041,7 @@ td, th, .list .nm, .post h3, .team h3, .round-head h3 { overflow-wrap: anywhere;
         view.appendChild(card);
       }
       if (!rounds.length) {
-        view.appendChild(el('div', 'empty', 'Round-by-round results for ' + (entry.label || ('Season ' + n)) + ' will be added here.'));
+        view.appendChild(el('div', 'empty', entry.note || ('Round-by-round results for ' + (entry.label || ('Season ' + n)) + ' will be added here.')));
         return;
       }
       if (chosenRound[n] == null) {

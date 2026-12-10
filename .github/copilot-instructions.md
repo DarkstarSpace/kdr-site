@@ -38,6 +38,7 @@ The panel is `<div data-seasons data-seed="seasons-seed"></div>`. The seed is a 
 
 - Season keys are strings. Each season has `position`, `status` and `rounds`.
 - A season can carry an optional `label`, e.g. `"AFRONXT"`. The button shows `Season N` when it is missing.
+- A season can carry an optional `note`. It replaces the empty round-by-round text when the season has no rounds.
 - Each round has `name`, an optional `round` (the real round number; the page uses the place in the list when it is missing), an optional `points`, and `results`. A round with no results keeps `"results": []`.
 - Each result has `driver`, `result` (`"P7"`, `"DNF"`), `points` (`"3"`, `null` for none) and an optional `group` (`"Sprint 1"`).
 - Copy the data from Latest Result. Never invent a position, a point score or a DNF.

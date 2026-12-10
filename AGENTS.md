@@ -68,6 +68,7 @@ The seed is a JSON block near the end of the page, after `</footer>`, before the
 | --- | --- | --- |
 | season key | string, e.g. `"5"` | Season number. AFO starts at Season 2. |
 | `label` | string, optional | Name on the season button, e.g. `"AFRONXT"`. The default is `Season N`. |
+| `note` | string, optional | Text shown in place of the rounds when a season has none, e.g. `"Results will be updated when provided by league management"`. |
 | `position` | string | Championship position, e.g. `"7th"`. Omit it when there is none. |
 | `status` | string | Text next to the position, e.g. `"Final position"` or `"Current position · 22 pts"`. |
 | `rounds` | array | Every round of the season, in order. |
