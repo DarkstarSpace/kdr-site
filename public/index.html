@@ -190,6 +190,10 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
 .hero-wtcs { min-height: 420px; background: #0c0e12; }
 .hero-wtcs img { object-position: 50% 70%; }
 .hero-wtcs .hero-shade { background: linear-gradient(to top, rgba(8,10,14,0.9) 0%, rgba(8,10,14,0.35) 55%, rgba(8,10,14,0.05) 100%); }
+.hero-archive { min-height: 420px; background: #0c0e12; }
+.hero-archive img { object-position: 50% 45%; }
+.hero-archive .hero-shade { background: linear-gradient(to top, rgba(8,10,14,0.88) 0%, rgba(8,10,14,0.3) 55%, rgba(8,10,14,0.05) 100%); }
+.archive-body { padding-block: 32px 80px; }
 .afo-about { padding-block: 48px 80px; }
 .subtabs { display: flex; gap: 4px 28px; border-bottom: 1px solid var(--line); margin-top: 8px; }
 .subtabs a { padding: 14px 0; font-size: 0.95rem; font-weight: 600; color: var(--muted); text-decoration: none; border-bottom: 2px solid transparent; margin-bottom: -1px; }
@@ -854,11 +858,15 @@ td, th, .list .nm, .post h3, .team h3, .round-head h3 { overflow-wrap: anywhere;
   </section>
 
   <section id="archive" data-view="archive">
-    <div class="wrap">
-      <div class="hof-title">
-        <h2>Archive</h2>
-        <p class="sec-note">Past achievements and memorable moments of the team.</p>
+    <div class="hero hero-archive">
+      <img src="images/archive-banner.webp" alt="Black and blue number 20 GT car with a Fender livery passing the Welcome to Circuit de Spa-Francorchamps sign">
+      <div class="hero-shade"></div>
+      <div class="wrap hero-copy">
+        <h1>Archive</h1>
+        <p class="hero-lede">Past achievements and memorable moments of the team.</p>
       </div>
+    </div>
+    <div class="wrap archive-body">
       <div class="table-scroll">
         <table>
           <thead><tr><th>Date</th><th>Event</th></tr></thead>
